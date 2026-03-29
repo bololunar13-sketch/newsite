@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Site | Agência de Criação de Sites Profissionais</title>
+    <meta name="description" content="A New Site transforma ideias em realidade digital com sites profissionais, rápidos e ultra-modernos.">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+    <!-- Custom Cursor -->
+    <div class="cursor-glow"></div>
+    <div class="cursor-dot"></div>
+
+    <!-- Matrix / Particle Background Canvas -->
+    <canvas id="digitalRain"></canvas>
+    <div class="bg-gradient-overlay"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar glass">
+        <div class="container nav-content">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-code"></i> New<span>Site</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#depoimentos">Depoimentos</a></li>
+            </ul>
+            <a href="#contato" class="btn-glow-small">Fale Conosco</a>
+            <div class="mobile-menu-btn"><i class="fa-solid fa-bars"></i></div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-text" data-aos="fade-right" data-aos-duration="1000">
+                    <div class="badge-tech">
+                        <span class="live-dot"></span> Agência de Elite
+                    </div>
+                    <h1>Criamos <br><span class="text-gradient typed-text"></span></h1>
+                    <p>Transformamos ideias visionárias em experiências digitais imersivas. Design de ponta, performance extrema e conversão máxima.</p>
+                    <div class="hero-buttons">
+                        <a href="https://ig.me/m/newsite.web" target="_blank" class="btn-glow">Falar no Instagram <i class="fa-brands fa-instagram"></i></a>
+                        <a href="#portfolio" class="btn-outline">Ver Portfólio</a>
+                    </div>
+                    <div class="tech-stack">
+                        <i class="fa-brands fa-html5"></i>
+                        <i class="fa-brands fa-css3-alt"></i>
+                        <i class="fa-brands fa-js"></i>
+                        <i class="fa-brands fa-react"></i>
+                        <i class="fa-brands fa-node"></i>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1542831371-29b0f74f9713?q=80&w=2070&auto=format&fit=crop" alt="Monitor com Código de Programação" class="floating-image" id="hero-img" style="object-fit: cover; max-height: 500px;">
+                    <div class="glow-backdrop"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sobre Section -->
+        <section id="sobre" class="sobre-section">
+            <div class="container sobre-container">
+                <div class="sobre-image" data-aos="zoom-in" data-aos-duration="1000">
+                    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=2070&auto=format&fit=crop" alt="Visual de Códigos" class="tilt-element" style="object-fit: cover; max-height: 500px; border-radius: 20px;">
+                </div>
+                <div class="sobre-text" data-aos="fade-up" data-aos-duration="1000">
+                    <h2>Quem é a <span class="text-gradient">New Site</span></h2>
+                    <p>Somos uma agência focada no futuro da web. Nossa missão é entregar não apenas sites, mas máquinas de conversão com estética invejável e tecnologia de última geração. Acreditamos que a primeira impressão no universo digital dita o sucesso de uma marca.</p>
+                    <ul class="valores-list">
+                        <li><i class="fa-solid fa-bolt text-cyan"></i> <strong>Performance Extrema:</strong> Carregamento em milissegundos.</li>
+                        <li><i class="fa-solid fa-wand-magic-sparkles text-purple"></i> <strong>Design Premium:</strong> Estética moderna que impressiona.</li>
+                        <li><i class="fa-solid fa-mobile-screen-button text-cyan"></i> <strong>Mobile First:</strong> Experiência perfeita em qualquer tela.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Serviços Section -->
+        <section id="servicos" class="servicos-section">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <h2>Nossos <span class="text-gradient">Serviços</span></h2>
+                    <p>Dominamos as tecnologias essenciais para escalar o seu negócio.</p>
+                </div>
+                <div class="cards-grid">
+                    <div class="card glass tilt-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="card-icon"><i class="fa-solid fa-globe"></i></div>
+                        <h3>Criação de Sites</h3>
+                        <p>Sites institucionais dinâmicos e totalmente customizados para sua marca, focados em UX.</p>
+                    </div>
+                    <div class="card glass tilt-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="card-icon"><i class="fa-solid fa-rocket"></i></div>
+                        <h3>Landing Pages</h3>
+                        <p>Páginas de alta conversão projetadas com neurodesign para campanhas e lançamentos.</p>
+                    </div>
+                    <div class="card glass tilt-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="card-icon"><i class="fa-solid fa-cart-shopping"></i></div>
+                        <h3>E-commerce</h3>
+                        <p>Lojas virtuais robustas e escaláveis, desenvolvidas com fluxos de checkout otimizados.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfólio Section -->
+        <section id="portfolio" class="portfolio-section">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <h2>Projetos de <span class="text-gradient">Destaque</span></h2>
+                    <p>Explore as experiências digitais que construímos.</p>
+                </div>
+                <div class="portfolio-grid">
+                    <div class="portfolio-item" data-aos="zoom-in" data-aos-delay="100">
+                        <img src="assets/portfolio1.png" alt="SaaS Dashboard">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-content">
+                                <h3>Fintech Dashboard</h3>
+                                <p>UI/UX Design & Front-end</p>
+                                <a href="#" class="view-btn"><i class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-item" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="placeholder-img tech-bg-1"></div>
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-content">
+                                <h3>Cyber Security LP</h3>
+                                <p>Web Design & Animação 3D</p>
+                                <a href="#" class="view-btn"><i class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-item wide" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="placeholder-img tech-bg-2"></div>
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-content">
+                                <h3>E-commerce Premium</h3>
+                                <p>Desenvolvimento Full-Stack</p>
+                                <a href="#" class="view-btn"><i class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Depoimentos Section -->
+        <section id="depoimentos" class="depoimentos-section">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <h2>O Que <span class="text-gradient">Dizem</span></h2>
+                    <p>A satisfação de quem já elevou seu nível digital.</p>
+                </div>
+                <div class="carousel-container" data-aos="fade-up">
+                    <div class="testimonial-card glass">
+                        <i class="fa-solid fa-quote-left quote-icon"></i>
+                        <p>"A New Site revolucionou nossa presença online. O design é de outro mundo e a performance dobrou nossas conversões."</p>
+                        <div class="author">
+                            <div class="avatar"><i class="fa-solid fa-user-astronaut"></i></div>
+                            <div class="author-info">
+                                <h4>Carlos Mendes</h4>
+                                <span>CEO, TechGrow</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card glass">
+                        <i class="fa-solid fa-quote-left quote-icon"></i>
+                        <p>"Simplesmente espetacular. O nível de detalhes nas animações e a responsividade perfeita em superou as expectativas."</p>
+                        <div class="author">
+                            <div class="avatar"><i class="fa-solid fa-user-ninja"></i></div>
+                            <div class="author-info">
+                                <h4>Amanda Silva</h4>
+                                <span>Diretora de Marketing</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card glass">
+                        <i class="fa-solid fa-quote-left quote-icon"></i>
+                        <p>"Mestres das Animações. Entregaram no prazo com uma estética cyber/moderna impecável."</p>
+                        <div class="author">
+                            <div class="avatar"><i class="fa-solid fa-user-tie"></i></div>
+                            <div class="author-info">
+                                <h4>Roberto Alves</h4>
+                                <span>Founder, NexaCorp</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contato Section -->
+        <section id="contato" class="contato-section">
+            <div class="container contato-container">
+                <div class="contato-info" data-aos="fade-right">
+                    <h2>Pronto para <br><span class="text-gradient">Evoluir?</span></h2>
+                    <p>Preencha o formulário para iniciarmos seu projeto e transformar sua ideia em código.</p>
+                    <div class="contact-details">
+                        <a href="https://ig.me/m/newsite.web" target="_blank" class="contact-item">
+                            <div class="icon-box" style="border-color: #bc13fe; color: #bc13fe; box-shadow: 0 0 15px rgba(188, 19, 254, 0.4);"><i class="fa-brands fa-instagram"></i></div>
+                            <div>
+                                <h4>Instagram (Principal)</h4>
+                                <p>@newsite.web</p>
+                            </div>
+                        </a>
+                        <div class="contact-item">
+                            <div class="icon-box"><i class="fa-solid fa-envelope"></i></div>
+                            <div>
+                                <h4>Email</h4>
+                                <p>newsite.exe@gmail.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="form-wrapper glass" data-aos="fade-left">
+                    <form id="contactForm">
+                        <div class="input-group">
+                            <input type="text" id="name" required>
+                            <label for="name">Seu Nome</label>
+                            <div class="input-line"></div>
+                        </div>
+                        <div class="input-group">
+                            <input type="email" id="email" required>
+                            <label for="email">Seu E-mail</label>
+                            <div class="input-line"></div>
+                        </div>
+                        <div class="input-group">
+                            <textarea id="message" rows="4" required></textarea>
+                            <label for="message">Ideia do Projeto</label>
+                            <div class="input-line"></div>
+                        </div>
+                        <button type="submit" class="btn-glow btn-full">Enviar Mensagem <i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container text-center">
+            <div class="footer-content" style="display:flex; justify-content:space-between; margin-bottom: 2rem;">
+                <div class="footer-brand text-left" style="text-align:left;">
+                    <a href="#" class="logo"><i class="fa-solid fa-code"></i> New<span>Site</span></a>
+                </div>
+                <div class="social-links">
+                    <a href="https://ig.me/m/newsite.web" target="_blank" title="Enviar DM direto no Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-github"></i></a>
+                </div>
+            </div>
+            <p style="color:#9ba0b5;text-align:center;">&copy; 2026 New Site. Agência Digital.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
